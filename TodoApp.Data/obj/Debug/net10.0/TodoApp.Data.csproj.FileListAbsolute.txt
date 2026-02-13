@@ -1,0 +1,15 @@
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\bin\Debug\net10.0\TodoApp.Data.deps.json
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\bin\Debug\net10.0\TodoApp.Data.dll
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\bin\Debug\net10.0\TodoApp.Data.pdb
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\bin\Debug\net10.0\TodoApp.Domain.dll
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\bin\Debug\net10.0\TodoApp.Domain.pdb
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp.Data.csproj.AssemblyReference.cache
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp.Data.AssemblyInfoInputs.cache
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp.Data.AssemblyInfo.cs
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp.Data.csproj.CoreCompileInputs.cache
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp..04C6B052.Up2Date
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp.Data.dll
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\refint\TodoApp.Data.dll
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\TodoApp.Data.pdb
+C:\Users\pca57\Desktop\TodoApp\TodoApp.Data\obj\Debug\net10.0\ref\TodoApp.Data.dll

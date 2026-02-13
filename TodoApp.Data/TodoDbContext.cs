@@ -1,0 +1,26 @@
+using System;
+using Microsoft.EntityFrameworkCore;
+using TodoApp.Domain.Entities;
+
+namespace TodoApp.Data
+{
+    public class TodoDbContext : DbContext
+    {
+        public TodoDbContext(DbContextOptions<TodoDbContext> options) 
+            : base(options)
+        {
+        }
+
+        public DbSet<Todo> Todos { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<Todo>(entity =>
+            {
+                entity.HasKey(e => e.Id);
+                entity.Property(e => e.Title).IsRequired().HasMaxLength(200);
+                entity.Property(e => e.Description).HasMaxLength(1000);
+            });
+        }
+    }
+}
